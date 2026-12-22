@@ -1,6 +1,14 @@
-- Hi, I’m @AradHajari
-- I am a third-year Computer Science student at Concordia University and a full stack web developer.
-- I mainly use typescript and I am proficient in both React.js and Svelte as frontend frameworks.
-- My experience includes working with Firebase, OpenAI API, LangChain, and Pinecone to develop AI-powered retrieval chatbots and chat applications. 
-- Checkout my website at https://aradportfolio.vercel.app/
-- Contact me by my linkdien at https://www.linkedin.com/in/arad-hajari-00432621a/
+### Hi, I'm Arad Hajari
+
+Computer Science student at Concordia University building AI agent infrastructure, desktop and browser control tools, and full-stack TypeScript applications.
+
+#### Featured Open-Source Projects
+
+- **[Vixi Computer Use](https://github.com/AradHajari/vixi-computer)** ([demos & benchmarks](https://tavix.dev/computer)) — Open-source macOS background desktop control daemon, universal Swift overlay, and MCP server (`8` tools, `1,590` schema tokens, `0` focus-stealing).
+- **[Vixi for Chrome](https://github.com/AradHajari/vixi-chrome)** ([demos & benchmarks](https://tavix.dev/chrome)) — Open-source Chrome extension (MV3) and MCP server for driving signed-in Chrome tabs in the background over CDP without taking over the user's screen.
+- **[Vixi](https://github.com/AradHajari/vixi)** ([tavix.dev](https://tavix.dev)) — Local-first, remote-ready workspace for running coding agents across desktop, web, and mobile.
+
+#### Links
+
+- Portfolio & demos: [aradportfolio.vercel.app](https://aradportfolio.vercel.app/)
+- LinkedIn: [linkedin.com/in/arad-hajari-00432621a](https://www.linkedin.com/in/arad-hajari-00432621a/)
